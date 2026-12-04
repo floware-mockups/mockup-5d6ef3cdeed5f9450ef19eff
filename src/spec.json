@@ -1,0 +1,356 @@
+{
+  "title": "Monitoraggio dell’assistenza domiciliare",
+  "description": "Cruscotto per consultare richieste, regolamenti e servizi erogati nei comuni aderenti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "andamento-servizio",
+      "title": "Andamento del servizio",
+      "description": "Vista d’insieme delle richieste e degli interventi domiciliari per comune.",
+      "metrics": [
+        {
+          "label": "Richieste ricevute",
+          "value": "24"
+        },
+        {
+          "label": "In valutazione",
+          "value": "6"
+        },
+        {
+          "label": "Interventi attivi",
+          "value": "15"
+        },
+        {
+          "label": "Comuni aderenti",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Comune",
+        "Stato",
+        "Tipologia di servizio",
+        "Richieste"
+      ],
+      "rows": [
+        [
+          "Lumo Verde",
+          "In valutazione",
+          "Assistenza domestica",
+          "4"
+        ],
+        [
+          "Velaquieta",
+          "Attiva",
+          "Supporto quotidiano",
+          "7"
+        ],
+        [
+          "Nubifonte",
+          "Attiva",
+          "Accompagnamento",
+          "5"
+        ],
+        [
+          "Lunacampo",
+          "Da assegnare",
+          "Assistenza domestica",
+          "3"
+        ],
+        [
+          "Lumo Verde",
+          "Attiva",
+          "Supporto quotidiano",
+          "2"
+        ],
+        [
+          "Velaquieta",
+          "In valutazione",
+          "Accompagnamento",
+          "1"
+        ],
+        [
+          "Nubifonte",
+          "Da assegnare",
+          "Assistenza domestica",
+          "1"
+        ],
+        [
+          "Lunacampo",
+          "Attiva",
+          "Supporto quotidiano",
+          "1"
+        ]
+      ],
+      "form": [
+        "Comune",
+        "Stato",
+        "Tipologia di servizio",
+        "Richieste"
+      ]
+    },
+    {
+      "id": "richieste-in-entrata",
+      "title": "Richieste in entrata",
+      "description": "Elenco delle richieste ricevute, con stato e servizio richiesto.",
+      "metrics": [
+        {
+          "label": "Totale richieste",
+          "value": "24"
+        },
+        {
+          "label": "Da valutare",
+          "value": "6"
+        },
+        {
+          "label": "Assegnate",
+          "value": "11"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Comune",
+        "Data",
+        "Tipologia di servizio",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "R-2401",
+          "Lumo Verde",
+          "12/05/2025",
+          "Assistenza domestica",
+          "Da valutare"
+        ],
+        [
+          "R-2402",
+          "Velaquieta",
+          "13/05/2025",
+          "Accompagnamento",
+          "Assegnata"
+        ],
+        [
+          "R-2403",
+          "Nubifonte",
+          "14/05/2025",
+          "Supporto quotidiano",
+          "In lavorazione"
+        ],
+        [
+          "R-2404",
+          "Lunacampo",
+          "15/05/2025",
+          "Assistenza domestica",
+          "Assegnata"
+        ],
+        [
+          "R-2405",
+          "Lumo Verde",
+          "16/05/2025",
+          "Accompagnamento",
+          "Da valutare"
+        ],
+        [
+          "R-2406",
+          "Velaquieta",
+          "17/05/2025",
+          "Supporto quotidiano",
+          "Conclusa"
+        ],
+        [
+          "R-2407",
+          "Nubifonte",
+          "18/05/2025",
+          "Assistenza domestica",
+          "In lavorazione"
+        ],
+        [
+          "R-2408",
+          "Lunacampo",
+          "19/05/2025",
+          "Accompagnamento",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Comune",
+        "Data",
+        "Tipologia di servizio",
+        "Stato"
+      ]
+    },
+    {
+      "id": "regolamenti-comunali",
+      "title": "Regolamenti comunali",
+      "description": "Riepilogo delle regole locali applicate al servizio, con riferimenti inventati.",
+      "metrics": [
+        {
+          "label": "Regolamenti registrati",
+          "value": "4"
+        },
+        {
+          "label": "Revisioni da verificare",
+          "value": "1"
+        },
+        {
+          "label": "Comuni coperti",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Comune",
+        "Riferimento",
+        "Ambito",
+        "Decorrenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo Verde",
+          "Reg. LV-12",
+          "Accesso al servizio",
+          "01/01/2025",
+          "In vigore"
+        ],
+        [
+          "Velaquieta",
+          "Reg. VQ-08",
+          "Fasce di assistenza",
+          "15/02/2025",
+          "In vigore"
+        ],
+        [
+          "Nubifonte",
+          "Reg. NF-21",
+          "Priorità richieste",
+          "01/03/2025",
+          "Da verificare"
+        ],
+        [
+          "Lunacampo",
+          "Reg. LC-05",
+          "Interventi domiciliari",
+          "10/01/2025",
+          "In vigore"
+        ],
+        [
+          "Lumo Verde",
+          "Reg. LV-09",
+          "Rendicontazione",
+          "01/01/2024",
+          "Sostituito"
+        ],
+        [
+          "Velaquieta",
+          "Reg. VQ-11",
+          "Rendicontazione",
+          "15/02/2025",
+          "In vigore"
+        ]
+      ],
+      "form": [
+        "Comune",
+        "Riferimento",
+        "Ambito",
+        "Decorrenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "servizi-erogati",
+      "title": "Servizi erogati",
+      "description": "Consultazione delle tipologie di intervento e delle ore rendicontate per comune.",
+      "metrics": [
+        {
+          "label": "Interventi attivi",
+          "value": "15"
+        },
+        {
+          "label": "Ore rendicontate",
+          "value": "186"
+        },
+        {
+          "label": "Tipologie disponibili",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Comune",
+        "Tipologia di servizio",
+        "Interventi attivi",
+        "Ore nel mese",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo Verde",
+          "Assistenza domestica",
+          "3",
+          "36",
+          "Attivo"
+        ],
+        [
+          "Lumo Verde",
+          "Supporto quotidiano",
+          "2",
+          "24",
+          "Attivo"
+        ],
+        [
+          "Velaquieta",
+          "Assistenza domestica",
+          "2",
+          "28",
+          "Attivo"
+        ],
+        [
+          "Velaquieta",
+          "Accompagnamento",
+          "3",
+          "32",
+          "Attivo"
+        ],
+        [
+          "Nubifonte",
+          "Supporto quotidiano",
+          "2",
+          "26",
+          "Attivo"
+        ],
+        [
+          "Nubifonte",
+          "Assistenza domestica",
+          "1",
+          "14",
+          "In avvio"
+        ],
+        [
+          "Lunacampo",
+          "Accompagnamento",
+          "1",
+          "12",
+          "Attivo"
+        ],
+        [
+          "Lunacampo",
+          "Supporto quotidiano",
+          "1",
+          "14",
+          "Attivo"
+        ]
+      ],
+      "form": [
+        "Comune",
+        "Tipologia di servizio",
+        "Interventi attivi",
+        "Ore nel mese",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "petrolio",
+    "fonts": "alta-leggibilita"
+  }
+}
